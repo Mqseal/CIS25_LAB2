@@ -1,0 +1,5 @@
+1. 2 (isnt 2.4 because you are using "int" not "double")
+2. 2 (% gets the remainder after the division)
+3. 3.333333 
+4. 6.333333
+5. 2.4 (it converts b to an double, so the result will include a decimal)
